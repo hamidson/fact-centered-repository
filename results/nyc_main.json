@@ -1,0 +1,328 @@
+{
+ "20000_groupby_type_borough_day": {
+  "facts": 1184,
+  "reduction": 94.08,
+  "pairs_model": 1125165,
+  "pairs_silver": 17574,
+  "P": 0.009571040691809645,
+  "R": 0.6127802435415955,
+  "F1": 0.018847698380820115,
+  "agency_dup_n": 545,
+  "agency_dup_recall": 0.9761467889908257,
+  "merged_rate_nondup": 0.9398098175276278,
+  "agency_dup_warm_n": 0,
+  "agency_dup_warm_recall": null,
+  "nondup_merge_rate_warm": null
+ },
+ "20000_category_referent": {
+  "facts": 3120,
+  "reduction": 84.39999999999999,
+  "ops": {
+   "I": 20000,
+   "L": 21784,
+   "M": 16880,
+   "U": 0,
+   "C": 1956
+  },
+  "secs": 4.851280689239502,
+  "rps": 4122.622721946696,
+  "late_after_close": 6473,
+  "link_types": {
+   "evidence": 19762,
+   "related": 2022
+  },
+  "stat": {
+   "transitions": 20000,
+   "max_bucket": 1294,
+   "scanned": 5672972,
+   "match": 103960,
+   "closure_iters": 16880
+  },
+  "residual_I1": null,
+  "pairs_model": 747258,
+  "pairs_silver": 17574,
+  "P": 0.014229355858351467,
+  "R": 0.6050415386366222,
+  "F1": 0.02780479896238651,
+  "agency_dup_n": 545,
+  "agency_dup_recall": 0.9559633027522936,
+  "merged_rate_nondup": 0.840863531225906,
+  "agency_dup_warm_n": 0,
+  "agency_dup_warm_recall": null,
+  "nondup_merge_rate_warm": null
+ },
+ "20000_address_referent": {
+  "facts": 17526,
+  "reduction": 12.370000000000003,
+  "ops": {
+   "I": 20000,
+   "L": 20714,
+   "M": 2474,
+   "U": 0,
+   "C": 10070
+  },
+  "secs": 1.6009962558746338,
+  "rps": 12492.22159428092,
+  "late_after_close": 1966,
+  "link_types": {
+   "evidence": 19762,
+   "related": 952
+  },
+  "stat": {
+   "transitions": 20000,
+   "max_bucket": 77,
+   "scanned": 56159,
+   "match": 3917,
+   "closure_iters": 2474
+  },
+  "residual_I1": 0,
+  "pairs_model": 5592,
+  "pairs_silver": 17574,
+  "P": 1.0,
+  "R": 0.3181973369750768,
+  "F1": 0.4827764827764828,
+  "agency_dup_n": 545,
+  "agency_dup_recall": 0.5981651376146789,
+  "merged_rate_nondup": 0.11040863531225906,
+  "agency_dup_warm_n": 0,
+  "agency_dup_warm_recall": null,
+  "nondup_merge_rate_warm": null
+ },
+ "20000_address_referent_reopen": {
+  "facts": 16052,
+  "reduction": 19.740000000000002,
+  "ops": {
+   "I": 18526,
+   "L": 20649,
+   "M": 2474,
+   "U": 1474,
+   "C": 10070
+  },
+  "secs": 1.55240797996521,
+  "rps": 12883.21128086974,
+  "late_after_close": 1474,
+  "link_types": {
+   "evidence": 19762,
+   "related": 887
+  },
+  "stat": {
+   "transitions": 20000,
+   "max_bucket": 75,
+   "scanned": 49409,
+   "match": 3920,
+   "closure_iters": 2474
+  },
+  "residual_I1": 0,
+  "pairs_model": 14246,
+  "pairs_silver": 17574,
+  "P": 1.0,
+  "R": 0.8106293387959486,
+  "F1": 0.895411690760528,
+  "agency_dup_n": 545,
+  "agency_dup_recall": 0.6201834862385321,
+  "merged_rate_nondup": 0.18555641223335903,
+  "agency_dup_warm_n": 0,
+  "agency_dup_warm_recall": null,
+  "nondup_merge_rate_warm": null
+ },
+ "20000_location_cell_reopen": {
+  "facts": 15733,
+  "reduction": 21.335000000000004,
+  "ops": {
+   "I": 18360,
+   "L": 20725,
+   "M": 2627,
+   "U": 1640,
+   "C": 9973
+  },
+  "secs": 1.624718189239502,
+  "rps": 12309.827102607622,
+  "late_after_close": 1640,
+  "link_types": {
+   "evidence": 19762,
+   "related": 963
+  },
+  "stat": {
+   "transitions": 20000,
+   "max_bucket": 75,
+   "scanned": 48418,
+   "match": 4112,
+   "closure_iters": 2627
+  },
+  "residual_I1": 0,
+  "pairs_model": 15905,
+  "pairs_silver": 17574,
+  "P": 0.8601697579377554,
+  "R": 0.7784795720951405,
+  "F1": 0.8172884494757907,
+  "agency_dup_n": 545,
+  "agency_dup_recall": 0.6311926605504588,
+  "merged_rate_nondup": 0.20164482138267797,
+  "agency_dup_warm_n": 0,
+  "agency_dup_warm_recall": null,
+  "nondup_merge_rate_warm": null
+ },
+ "100000_groupby_type_borough_day": {
+  "facts": 5216,
+  "reduction": 94.784,
+  "pairs_model": 6160728,
+  "pairs_silver": 331348,
+  "P": 0.01144588756393725,
+  "R": 0.21281251131740647,
+  "F1": 0.021723405579355513,
+  "agency_dup_n": 2855,
+  "agency_dup_recall": 0.9779334500875657,
+  "merged_rate_nondup": 0.9469555818621648,
+  "agency_dup_warm_n": 2164,
+  "agency_dup_warm_recall": 0.9773567467652495,
+  "nondup_merge_rate_warm": 0.9466072175003484
+ },
+ "100000_category_referent": {
+  "facts": 11180,
+  "reduction": 88.82,
+  "ops": {
+   "I": 100000,
+   "L": 106288,
+   "M": 88820,
+   "U": 0,
+   "C": 9021
+  },
+  "secs": 38.57172513008118,
+  "rps": 2592.572659448212,
+  "late_after_close": 34958,
+  "link_types": {
+   "evidence": 98684,
+   "related": 7604
+  },
+  "stat": {
+   "transitions": 100000,
+   "max_bucket": 5920,
+   "scanned": 90262478,
+   "match": 670824,
+   "closure_iters": 88820
+  },
+  "residual_I1": null,
+  "pairs_model": 9744500,
+  "pairs_silver": 331348,
+  "P": 0.009617835702190979,
+  "R": 0.28284764054709854,
+  "F1": 0.018603099213088566,
+  "agency_dup_n": 2855,
+  "agency_dup_recall": 0.9747810858143607,
+  "merged_rate_nondup": 0.8856554634824232,
+  "agency_dup_warm_n": 2164,
+  "agency_dup_warm_recall": 0.9796672828096118,
+  "nondup_merge_rate_warm": 0.8971436533370489
+ },
+ "100000_address_referent": {
+  "facts": 85675,
+  "reduction": 14.325,
+  "ops": {
+   "I": 100000,
+   "L": 109715,
+   "M": 14325,
+   "U": 0,
+   "C": 63609
+  },
+  "secs": 8.27431344985962,
+  "rps": 12085.594847956429,
+  "late_after_close": 15362,
+  "link_types": {
+   "evidence": 98684,
+   "related": 11031
+  },
+  "stat": {
+   "transitions": 100000,
+   "max_bucket": 468,
+   "scanned": 808792,
+   "match": 27550,
+   "closure_iters": 14325
+  },
+  "residual_I1": 0,
+  "pairs_model": 50359,
+  "pairs_silver": 331348,
+  "P": 1.0,
+  "R": 0.15198220601904947,
+  "F1": 0.2638620722176958,
+  "agency_dup_n": 2855,
+  "agency_dup_recall": 0.6693520140105079,
+  "merged_rate_nondup": 0.1277883576097586,
+  "agency_dup_warm_n": 2164,
+  "agency_dup_warm_recall": 0.683456561922366,
+  "nondup_merge_rate_warm": 0.1328270865264038
+ },
+ "100000_address_referent_reopen": {
+  "facts": 74400,
+  "reduction": 25.6,
+  "ops": {
+   "I": 88725,
+   "L": 108884,
+   "M": 14325,
+   "U": 11275,
+   "C": 63609
+  },
+  "secs": 8.494258403778076,
+  "rps": 11772.658099913937,
+  "late_after_close": 11275,
+  "link_types": {
+   "evidence": 98684,
+   "related": 10200
+  },
+  "stat": {
+   "transitions": 100000,
+   "max_bucket": 404,
+   "scanned": 668939,
+   "match": 27686,
+   "closure_iters": 14325
+  },
+  "residual_I1": 0,
+  "pairs_model": 295224,
+  "pairs_silver": 331348,
+  "P": 1.0,
+  "R": 0.8909786689522797,
+  "F1": 0.9423466098070133,
+  "agency_dup_n": 2855,
+  "agency_dup_recall": 0.7124343257443082,
+  "merged_rate_nondup": 0.24258582531267692,
+  "agency_dup_warm_n": 2164,
+  "agency_dup_warm_recall": 0.7310536044362292,
+  "nondup_merge_rate_warm": 0.25825553852584643
+ },
+ "100000_location_cell_reopen": {
+  "facts": 72252,
+  "reduction": 27.747999999999994,
+  "ops": {
+   "I": 87523,
+   "L": 110809,
+   "M": 15271,
+   "U": 12477,
+   "C": 63135
+  },
+  "secs": 12.18883466720581,
+  "rps": 8204.229750449489,
+  "late_after_close": 12477,
+  "link_types": {
+   "evidence": 98684,
+   "related": 12125
+  },
+  "stat": {
+   "transitions": 100000,
+   "max_bucket": 404,
+   "scanned": 650303,
+   "match": 27059,
+   "closure_iters": 15271
+  },
+  "residual_I1": 0,
+  "pairs_model": 337527,
+  "pairs_silver": 331348,
+  "P": 0.8634687002817553,
+  "R": 0.8795707232275433,
+  "F1": 0.8714453373201271,
+  "agency_dup_n": 2855,
+  "agency_dup_recall": 0.6718038528896673,
+  "merged_rate_nondup": 0.2658911935766123,
+  "agency_dup_warm_n": 2164,
+  "agency_dup_warm_recall": 0.6751386321626618,
+  "nondup_merge_rate_warm": 0.2847150620036227
+ }
+}

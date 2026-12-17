@@ -17,7 +17,8 @@ def run(s, **kw):
     el = time.time() - t
     lab = R.labels(len(s)); nf = len(set(lab))
     return R, lab, dict(facts=nf, reduction=100 * (1 - nf / len(s)), ops=dict(R.ops), secs=el,
-                        rps=len(s) / el, late_after_close=R.late_after_close)
+                        rps=len(s) / el, late_after_close=R.late_after_close,
+                        link_types=dict(R.link_types), stat=dict(R.stat))
 
 def ev(s, lab):
     """Silver-standard pairwise P/R/F1 plus agency-confirmed duplicate recall (72 h warm-up)."""

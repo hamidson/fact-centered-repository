@@ -1,0 +1,84 @@
+where,claim,paper,computed,ok
+Table II,facts N=20000,16052,16052,True
+Table II,I N=20000,18526,18526,True
+Table II,M N=20000,2474,2474,True
+Table II,U N=20000,1474,1474,True
+Table II,C N=20000,10070,10070,True
+Table II,evidentiary links N=20000,19762,19762,True
+Table II,reduction N=20000,19.74,19.74,True
+Table II,facts N=100000,74400,74400,True
+Table II,I N=100000,88725,88725,True
+Table II,M N=100000,14325,14325,True
+Table II,U N=100000,11275,11275,True
+Table II,C N=100000,63609,63609,True
+Table II,evidentiary links N=100000,98684,98684,True
+Table II,reduction N=100000,25.6,25.6,True
+VI-B text,related links N=100000,10200,10200,True
+VI-B text,I + U = N,100000,100000,True
+Table III,groupby_type_borough_day reduction,94.8,94.8,True
+Table III,groupby_type_borough_day silver F1,0.022,0.022,True
+Table III,groupby_type_borough_day confirmed dup merged,0.977,0.977,True
+Table III,groupby_type_borough_day other merged,0.947,0.947,True
+Table III,category_referent reduction,88.8,88.8,True
+Table III,category_referent silver F1,0.019,0.019,True
+Table III,category_referent confirmed dup merged,0.98,0.98,True
+Table III,category_referent other merged,0.897,0.897,True
+Table III,address_referent reduction,14.3,14.3,True
+Table III,address_referent silver F1,0.264,0.264,True
+Table III,address_referent confirmed dup merged,0.683,0.683,True
+Table III,address_referent other merged,0.133,0.133,True
+Table III,address_referent_reopen reduction,25.6,25.6,True
+Table III,address_referent_reopen silver F1,0.942,0.942,True
+Table III,address_referent_reopen confirmed dup merged,0.731,0.731,True
+Table III,address_referent_reopen other merged,0.258,0.258,True
+Table III,location_cell_reopen reduction,27.7,27.7,True
+Table III,location_cell_reopen silver F1,0.871,0.871,True
+Table III,location_cell_reopen confirmed dup merged,0.675,0.675,True
+Table III,location_cell_reopen other merged,0.285,0.285,True
+VI-B,agency duplicate marks,2855,2855,True
+VI-B,marks after warm-up,2164,2164,True
+VI-B,silver precision / recall (address+reopen),"(1.0, 0.891)","(1.0, 0.891)",True
+VI-B,silver recall without reopen,0.152,0.152,True
+VI-B,A3 violations (late after close),11275,11275,True
+VI-B,cell precision cost vs address (0.14),0.14,0.14,True
+VI-B,residual I1 address+reopen,0,0,True
+VI-B,max reduction change over theta_m < 0.7,True,True,True
+VI-B,theta_t=24 reduction / F1,"(19.8, 0.799)","(19.8, 0.799)",True
+VI-B,theta_t=72 reduction / F1,"(25.6, 0.942)","(25.6, 0.942)",True
+VI-B,theta_t=168 reduction / F1,"(29.3, 0.92)","(29.3, 0.92)",True
+VI-B,precision at 168 h,0.949,0.949,True
+VI-B,"address: violations in 100,000 transitions",0,0,True
+VI-B,address: unbounded lookback identical,True,True,True
+VI-B,"category: I1 failures in 20,000 transitions",23,23,True
+VI-B,category: I2-I4 failures,0,0,True
+VI-E,Loghub: invariant violations,0,0,True
+VI-D,"reduction N=5,000 -> 100,000","(11.7, 25.6)","(11.7, 25.6)",True
+VI-D,address: entries / matches per record,"(6.7, 0.28)","(6.7, 0.28)",True
+VI-D,category: entries / matches per record,"(903, 6.7)","(903, 6.7)",True
+Table IV,Rule-based,"(0.778, 0.528, 0.468)","(0.778, 0.528, 0.468)",True
+Table IV,TF-IDF + logistic regression,"(0.862, 0.87, 0.862)","(0.862, 0.87, 0.862)",True
+Table IV,Proposed hybrid,"(0.835, 0.86, 0.843)","(0.835, 0.86, 0.843)",True
+Table IV,std <= 0.003 every cell,True,True,True
+VI-C,F1 std across seeds <= 0.002,True,True,True
+VI-C,n train / test,"(58085, 14522)","(58085, 14522)",True
+VI-C,records with text,72607,72607,True
+VI-C,rule fire rate range %,"(10.3, 10.6)","(10.3, 10.6)",True
+VI-C,rule accuracy where fired %,"(89, 90)","(89, 90)",True
+VI-C,LR accuracy where fired %,"(99.6, 99.9)","(99.6, 99.9)",True
+VI-C,hybrid loses / gains,"((149, 168), (2, 6))","((149, 168), (2, 6))",True
+VI-C,McNemar p < 1e-29 all seeds,True,True,True
+VI-C,rule street/water P R F1,"(1.0, 0.102, 0.184)","(1.0, 0.102, 0.184)",True
+VI-C,rule noise P R F1,"(0.687, 0.03, 0.058)","(0.687, 0.03, 0.058)",True
+Table VI,"BGL (GA, reduction, P, F1)","(0.854, 2.1, 1.0, 1.0)","(0.8535, 2.1, 1.0, 1.0)",True
+VI-E,BGL recall (3 decimals),1.0,1.0,True
+Table VI,"HPC (GA, reduction, P, F1)","(0.932, 1.8, 0.975, 0.987)","(0.932, 1.75, 0.975, 0.98734)",True
+VI-E,HPC recall (3 decimals),1.0,1.0,True
+Table VI,"Thunderbird (GA, reduction, P, F1)","(0.944, 62.2, 0.967, 0.983)","(0.944, 62.2, 0.96684, 0.98314)",True
+VI-E,Thunderbird recall (3 decimals),1.0,1.0,True
+Table VI,"HDFS (GA, reduction, P, F1)","(1.0, 40.8, 0.996, 0.998)","(1.0, 40.75, 0.99569, 0.99784)",True
+VI-E,HDFS recall (3 decimals),1.0,1.0,True
+Table VI,"Spark (GA, reduction, P, F1)","(0.922, 98.6, 0.979, 0.989)","(0.9225, 98.6, 0.97869, 0.98923)",True
+VI-E,Spark recall (3 decimals),1.0,1.0,True
+Table VI,"Zookeeper (GA, reduction, P, F1)","(0.967, 75.6, 1.0, 1.0)","(0.9665, 75.55, 0.99996, 0.99998)",True
+VI-E,Zookeeper recall (3 decimals),1.0,1.0,True
+VI-E,HDFS precision at 600 s,0.718,0.718,True

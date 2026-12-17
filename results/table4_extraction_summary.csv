@@ -1,0 +1,4 @@
+method,macro_precision_mean,macro_precision_std,macro_precision_seed42,macro_precision_seed7,macro_precision_seed123,macro_recall_mean,macro_recall_std,macro_recall_seed42,macro_recall_seed7,macro_recall_seed123,macro_f1_mean,macro_f1_std,macro_f1_seed42,macro_f1_seed7,macro_f1_seed123,micro_f1_mean,micro_f1_std,micro_f1_seed42,micro_f1_seed7,micro_f1_seed123
+Rule-based,0.7779,0.0018,0.7771,0.7800,0.7767,0.5283,0.0004,0.5281,0.5288,0.5280,0.4678,0.0005,0.4677,0.4684,0.4675,0.5603,0.0005,0.5605,0.5606,0.5598
+TF-IDF + logistic regression,0.8619,0.0025,0.8647,0.8609,0.8600,0.8697,0.0022,0.8723,0.8685,0.8684,0.8621,0.0019,0.8642,0.8609,0.8612,0.7948,0.0021,0.7972,0.7934,0.7937
+Proposed hybrid,0.8353,0.0020,0.8367,0.8362,0.8330,0.8598,0.0013,0.8612,0.8599,0.8585,0.8428,0.0010,0.8434,0.8432,0.8417,0.7841,0.0014,0.7858,0.7836,0.7831

@@ -1,0 +1,17 @@
+run,records,facts,I1_violations,I2_violations,I3_violations,I4_violations,lemma1_violations,residual_I1,evidence_is_partition,unbounded_lookback_identical
+nyc_100000_address_referent_reopen,100000,74400,0,0,0,0,0,0,True,True
+nyc_100000_address_referent,100000,85675,0,0,0,0,0,0,True,True
+nyc_100000_location_cell_reopen,100000,72252,0,0,0,0,0,0,True,True
+nyc_20000_category_referent,20000,3120,23,0,0,0,0,1,True,
+loghub_BGL_60s,2000,1958,0,0,0,0,0,0,True,
+loghub_BGL_600s,2000,1887,0,0,0,0,0,0,True,
+loghub_HPC_60s,2000,1965,0,0,0,0,0,0,True,
+loghub_HPC_600s,2000,1926,0,0,0,0,0,0,True,
+loghub_Thunderbird_60s,2000,756,0,0,0,0,0,0,True,
+loghub_Thunderbird_600s,2000,667,0,0,0,0,0,0,True,
+loghub_HDFS_60s,2000,1185,0,0,0,0,0,0,True,
+loghub_HDFS_600s,2000,210,0,0,0,0,0,0,True,
+loghub_Spark_60s,2000,28,0,0,0,0,0,0,True,
+loghub_Spark_600s,2000,28,0,0,0,0,0,0,True,
+loghub_Zookeeper_60s,2000,489,0,0,0,0,0,0,True,
+loghub_Zookeeper_600s,2000,349,0,0,0,0,0,0,True,

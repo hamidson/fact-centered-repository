@@ -8,7 +8,7 @@ CONFIGS = [('category_referent', dict(ref='ct_borough')),
            ('address_referent', dict(ref='ct_addr')),
            ('address_referent_reopen', dict(ref='ct_addr', reopen=True)),   # proposed configuration
            ('location_cell_reopen', dict(ref='ct_cell', reopen=True))]
-KEYS = ('facts', 'reduction', 'ops', 'P', 'R', 'F1', 'agency_dup_warm_recall', 'nondup_merge_rate_warm',
+KEYS = ('facts', 'reduction', 'ops', 'link_types', 'P', 'R', 'F1', 'agency_dup_warm_recall', 'nondup_merge_rate_warm',
         'late_after_close', 'residual_I1')
 
 d = nyc(); print('records', len(d), d.created.min(), d.created.max())

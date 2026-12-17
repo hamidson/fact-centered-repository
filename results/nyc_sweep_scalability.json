@@ -1,0 +1,260 @@
+{
+ "sweep": [
+  {
+   "theta_m": 0.3,
+   "theta_t_h": 24,
+   "facts": 79946,
+   "reduction": 20.054000000000006,
+   "P": 1.0,
+   "R": 0.6664624503543103,
+   "F1": 0.7998529462366369,
+   "agency_dup_warm_recall": 0.63909426987061,
+   "nondup_merge_rate_warm": 0.19294970043193535,
+   "late_after_close": 6952
+  },
+  {
+   "theta_m": 0.3,
+   "theta_t_h": 72,
+   "facts": 74002,
+   "reduction": 25.997999999999998,
+   "P": 1.0,
+   "R": 0.8936495768798967,
+   "F1": 0.9438383825505174,
+   "agency_dup_warm_recall": 0.7338262476894639,
+   "nondup_merge_rate_warm": 0.2626027588128745,
+   "late_after_close": 11453
+  },
+  {
+   "theta_m": 0.3,
+   "theta_t_h": 168,
+   "facts": 70254,
+   "reduction": 29.745999999999995,
+   "P": 0.9483008011444007,
+   "R": 0.8962963410070379,
+   "F1": 0.9215654939684264,
+   "agency_dup_warm_recall": 0.7680221811460258,
+   "nondup_merge_rate_warm": 0.3137940643723004,
+   "late_after_close": 14472
+  },
+  {
+   "theta_m": 0.45,
+   "theta_t_h": 24,
+   "facts": 80238,
+   "reduction": 19.762,
+   "P": 1.0,
+   "R": 0.6649594987747022,
+   "F1": 0.7987695787964423,
+   "agency_dup_warm_recall": 0.6367837338262476,
+   "nondup_merge_rate_warm": 0.18988435279364638,
+   "late_after_close": 6853
+  },
+  {
+   "theta_m": 0.45,
+   "theta_t_h": 72,
+   "facts": 74400,
+   "reduction": 25.6,
+   "P": 1.0,
+   "R": 0.8909786689522797,
+   "F1": 0.9423466098070133,
+   "agency_dup_warm_recall": 0.7310536044362292,
+   "nondup_merge_rate_warm": 0.25825553852584643,
+   "late_after_close": 11275
+  },
+  {
+   "theta_m": 0.45,
+   "theta_t_h": 168,
+   "facts": 70711,
+   "reduction": 29.288999999999998,
+   "P": 0.9487913200630615,
+   "R": 0.8936073252290643,
+   "F1": 0.9203728800915104,
+   "agency_dup_warm_recall": 0.7652495378927912,
+   "nondup_merge_rate_warm": 0.3086247735822767,
+   "late_after_close": 14242
+  },
+  {
+   "theta_m": 0.6,
+   "theta_t_h": 24,
+   "facts": 80348,
+   "reduction": 19.652,
+   "P": 1.0,
+   "R": 0.6572878061735697,
+   "F1": 0.793209005370225,
+   "agency_dup_warm_recall": 0.6367837338262476,
+   "nondup_merge_rate_warm": 0.18881148112024523,
+   "late_after_close": 6848
+  },
+  {
+   "theta_m": 0.6,
+   "theta_t_h": 72,
+   "facts": 74533,
+   "reduction": 25.466999999999995,
+   "P": 1.0,
+   "R": 0.8844085372478482,
+   "F1": 0.9386590219332315,
+   "agency_dup_warm_recall": 0.7310536044362292,
+   "nondup_merge_rate_warm": 0.2568900654869723,
+   "late_after_close": 11254
+  },
+  {
+   "theta_m": 0.6,
+   "theta_t_h": 168,
+   "facts": 70871,
+   "reduction": 29.129000000000005,
+   "P": 0.9485133944563313,
+   "R": 0.8870221036493354,
+   "F1": 0.9167377556669761,
+   "agency_dup_warm_recall": 0.7652495378927912,
+   "nondup_merge_rate_warm": 0.30688309878779435,
+   "late_after_close": 14202
+  },
+  {
+   "theta_m": 0.75,
+   "theta_t_h": 24,
+   "facts": 80382,
+   "reduction": 19.618000000000002,
+   "P": 1.0,
+   "R": 0.657109745645062,
+   "F1": 0.7930793327019743,
+   "agency_dup_warm_recall": 0.6367837338262476,
+   "nondup_merge_rate_warm": 0.1884492127629929,
+   "late_after_close": 6830
+  },
+  {
+   "theta_m": 0.75,
+   "theta_t_h": 72,
+   "facts": 74571,
+   "reduction": 25.429000000000002,
+   "P": 1.0,
+   "R": 0.8840433622656543,
+   "F1": 0.9384533073618315,
+   "agency_dup_warm_recall": 0.7310536044362292,
+   "nondup_merge_rate_warm": 0.2564999303330082,
+   "late_after_close": 11232
+  },
+  {
+   "theta_m": 0.75,
+   "theta_t_h": 168,
+   "facts": 70914,
+   "reduction": 29.086000000000002,
+   "P": 0.9485461718765134,
+   "R": 0.8866720185424387,
+   "F1": 0.9165660555123993,
+   "agency_dup_warm_recall": 0.7652495378927912,
+   "nondup_merge_rate_warm": 0.306423296642051,
+   "late_after_close": 14176
+  }
+ ],
+ "scalability": [
+  {
+   "N": 5000,
+   "config": "address_referent_reopen",
+   "reduction": 11.680000000000001,
+   "secs": 0.22706961631774902,
+   "rps": 22019.67872708812,
+   "scanned_per_record": 1.4872,
+   "match_per_record": 0.136,
+   "closure_iters_per_record": 0.0886,
+   "max_bucket": 14
+  },
+  {
+   "N": 5000,
+   "config": "category_referent",
+   "reduction": 75.0,
+   "secs": 0.443284273147583,
+   "rps": 11279.443695344784,
+   "scanned_per_record": 67.4532,
+   "match_per_record": 3.801,
+   "closure_iters_per_record": 0.75,
+   "max_bucket": 356
+  },
+  {
+   "N": 10000,
+   "config": "address_referent_reopen",
+   "reduction": 15.120000000000001,
+   "secs": 0.46579885482788086,
+   "rps": 21468.494171577855,
+   "scanned_per_record": 1.6982,
+   "match_per_record": 0.1582,
+   "closure_iters_per_record": 0.1008,
+   "max_bucket": 27
+  },
+  {
+   "N": 10000,
+   "config": "category_referent",
+   "reduction": 80.49,
+   "secs": 1.2015454769134521,
+   "rps": 8322.614659320385,
+   "scanned_per_record": 145.6824,
+   "match_per_record": 4.6197,
+   "closure_iters_per_record": 0.8049,
+   "max_bucket": 667
+  },
+  {
+   "N": 20000,
+   "config": "address_referent_reopen",
+   "reduction": 19.740000000000002,
+   "secs": 1.1123554706573486,
+   "rps": 17979.86392621503,
+   "scanned_per_record": 2.47045,
+   "match_per_record": 0.196,
+   "closure_iters_per_record": 0.1237,
+   "max_bucket": 75
+  },
+  {
+   "N": 20000,
+   "config": "category_referent",
+   "reduction": 84.39999999999999,
+   "secs": 3.251430034637451,
+   "rps": 6151.13958687107,
+   "scanned_per_record": 283.6486,
+   "match_per_record": 5.198,
+   "closure_iters_per_record": 0.844,
+   "max_bucket": 1294
+  },
+  {
+   "N": 50000,
+   "config": "address_referent_reopen",
+   "reduction": 24.470000000000002,
+   "secs": 3.079542875289917,
+   "rps": 16236.175960139168,
+   "scanned_per_record": 3.64766,
+   "match_per_record": 0.22992,
+   "closure_iters_per_record": 0.13586,
+   "max_bucket": 141
+  },
+  {
+   "N": 50000,
+   "config": "category_referent",
+   "reduction": 87.39399999999999,
+   "secs": 11.72278642654419,
+   "rps": 4265.197554634604,
+   "scanned_per_record": 596.83172,
+   "match_per_record": 5.92946,
+   "closure_iters_per_record": 0.87394,
+   "max_bucket": 2993
+  },
+  {
+   "N": 100000,
+   "config": "address_referent_reopen",
+   "reduction": 25.6,
+   "secs": 7.9576637744903564,
+   "rps": 12566.502284322063,
+   "scanned_per_record": 6.68939,
+   "match_per_record": 0.27686,
+   "closure_iters_per_record": 0.14325,
+   "max_bucket": 404
+  },
+  {
+   "N": 100000,
+   "config": "category_referent",
+   "reduction": 88.82,
+   "secs": 29.462642908096313,
+   "rps": 3394.1286364544053,
+   "scanned_per_record": 902.62478,
+   "match_per_record": 6.70824,
+   "closure_iters_per_record": 0.8882,
+   "max_bucket": 5920
+  }
+ ]
+}

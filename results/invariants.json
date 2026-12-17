@@ -1,0 +1,402 @@
+{
+ "nyc_100000_address_referent_reopen": {
+  "records": 100000,
+  "facts": 74400,
+  "active": 22066,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 7.4584410190582275,
+  "ops": {
+   "I": 88725,
+   "L": 108884,
+   "M": 14325,
+   "U": 11275,
+   "C": 63609
+  },
+  "link_types": {
+   "evidence": 98684,
+   "related": 10200
+  },
+  "unbounded_lookback_identical_partition": true
+ },
+ "nyc_100000_address_referent": {
+  "records": 100000,
+  "facts": 85675,
+  "active": 22066,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 8.36997675895691,
+  "ops": {
+   "I": 100000,
+   "L": 109715,
+   "M": 14325,
+   "U": 0,
+   "C": 63609
+  },
+  "link_types": {
+   "evidence": 98684,
+   "related": 11031
+  },
+  "unbounded_lookback_identical_partition": true
+ },
+ "nyc_100000_location_cell_reopen": {
+  "records": 100000,
+  "facts": 72252,
+  "active": 21594,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 8.612468004226685,
+  "ops": {
+   "I": 87523,
+   "L": 110809,
+   "M": 15271,
+   "U": 12477,
+   "C": 63135
+  },
+  "link_types": {
+   "evidence": 98684,
+   "related": 12125
+  },
+  "unbounded_lookback_identical_partition": true
+ },
+ "nyc_20000_category_referent": {
+  "records": 20000,
+  "facts": 3120,
+  "active": 1164,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 1,
+  "violations_per_transition": {
+   "I1": 23
+  },
+  "secs": 4.029103994369507,
+  "ops": {
+   "I": 20000,
+   "L": 21784,
+   "M": 16880,
+   "U": 0,
+   "C": 1956
+  },
+  "link_types": {
+   "evidence": 19762,
+   "related": 2022
+  }
+ },
+ "loghub_BGL_60s": {
+  "records": 2000,
+  "facts": 1958,
+  "active": 1958,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 0.05166363716125488,
+  "ops": {
+   "I": 2000,
+   "L": 180,
+   "M": 42,
+   "U": 0,
+   "C": 0
+  },
+  "link_types": {
+   "related": 180
+  }
+ },
+ "loghub_BGL_600s": {
+  "records": 2000,
+  "facts": 1887,
+  "active": 1887,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 0.036115169525146484,
+  "ops": {
+   "I": 2000,
+   "L": 109,
+   "M": 113,
+   "U": 0,
+   "C": 0
+  },
+  "link_types": {
+   "related": 109
+  }
+ },
+ "loghub_HPC_60s": {
+  "records": 2000,
+  "facts": 1965,
+  "active": 1965,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 0.5958342552185059,
+  "ops": {
+   "I": 2000,
+   "L": 1667,
+   "M": 35,
+   "U": 0,
+   "C": 0
+  },
+  "link_types": {
+   "related": 1667
+  }
+ },
+ "loghub_HPC_600s": {
+  "records": 2000,
+  "facts": 1926,
+  "active": 1926,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 0.5831344127655029,
+  "ops": {
+   "I": 2000,
+   "L": 1628,
+   "M": 74,
+   "U": 0,
+   "C": 0
+  },
+  "link_types": {
+   "related": 1628
+  }
+ },
+ "loghub_Thunderbird_60s": {
+  "records": 2000,
+  "facts": 756,
+  "active": 756,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 1.0301260948181152,
+  "ops": {
+   "I": 2000,
+   "L": 265,
+   "M": 1244,
+   "U": 0,
+   "C": 0
+  },
+  "link_types": {
+   "related": 265
+  }
+ },
+ "loghub_Thunderbird_600s": {
+  "records": 2000,
+  "facts": 667,
+  "active": 667,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 1.0169436931610107,
+  "ops": {
+   "I": 2000,
+   "L": 176,
+   "M": 1333,
+   "U": 0,
+   "C": 0
+  },
+  "link_types": {
+   "related": 176
+  }
+ },
+ "loghub_HDFS_60s": {
+  "records": 2000,
+  "facts": 1185,
+  "active": 1185,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 3.7957241535186768,
+  "ops": {
+   "I": 2000,
+   "L": 1179,
+   "M": 815,
+   "U": 0,
+   "C": 0
+  },
+  "link_types": {
+   "related": 1179
+  }
+ },
+ "loghub_HDFS_600s": {
+  "records": 2000,
+  "facts": 210,
+  "active": 210,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 0.8050405979156494,
+  "ops": {
+   "I": 2000,
+   "L": 204,
+   "M": 1790,
+   "U": 0,
+   "C": 0
+  },
+  "link_types": {
+   "related": 204
+  }
+ },
+ "loghub_Spark_60s": {
+  "records": 2000,
+  "facts": 28,
+  "active": 28,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 0.19072246551513672,
+  "ops": {
+   "I": 2000,
+   "L": 10,
+   "M": 1972,
+   "U": 0,
+   "C": 0
+  },
+  "link_types": {
+   "related": 10
+  }
+ },
+ "loghub_Spark_600s": {
+  "records": 2000,
+  "facts": 28,
+  "active": 28,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 0.1877155303955078,
+  "ops": {
+   "I": 2000,
+   "L": 10,
+   "M": 1972,
+   "U": 0,
+   "C": 0
+  },
+  "link_types": {
+   "related": 10
+  }
+ },
+ "loghub_Zookeeper_60s": {
+  "records": 2000,
+  "facts": 489,
+  "active": 489,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 0.5427975654602051,
+  "ops": {
+   "I": 2000,
+   "L": 467,
+   "M": 1511,
+   "U": 0,
+   "C": 0
+  },
+  "link_types": {
+   "related": 467
+  }
+ },
+ "loghub_Zookeeper_600s": {
+  "records": 2000,
+  "facts": 349,
+  "active": 349,
+  "evidence_is_partition": true,
+  "every_record_in_successor": true,
+  "history_monotone": true,
+  "lemma1": true,
+  "inserts_plus_updates_eq_records": true,
+  "links_stored": true,
+  "residual_I1": 0,
+  "violations_per_transition": {},
+  "secs": 0.413088321685791,
+  "ops": {
+   "I": 2000,
+   "L": 327,
+   "M": 1651,
+   "U": 0,
+   "C": 0
+  },
+  "link_types": {
+   "related": 327
+  }
+ },
+ "total": {
+  "configurations": 16,
+  "transitions": 344000,
+  "violations": 23,
+  "residual_I1": 1,
+  "all_end_checks_pass": true
+ }
+}

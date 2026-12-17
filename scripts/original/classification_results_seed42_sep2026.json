@@ -1,0 +1,205 @@
+{
+  "random_state": 42,
+  "n_fetched": 150000,
+  "n_after_4class_filter": 72607,
+  "n_train": 58085,
+  "n_test": 14522,
+  "classes": [
+    "noise",
+    "parking",
+    "sanitation",
+    "street_water"
+  ],
+  "class_distribution": {
+    "parking": 34793,
+    "noise": 22495,
+    "street_water": 10634,
+    "sanitation": 4685
+  },
+  "rule_fire_rate_test": 0.1059,
+  "results": [
+    {
+      "method": "Rule-based",
+      "macro_precision": 0.7771,
+      "macro_recall": 0.5281,
+      "macro_f1": 0.4677,
+      "micro_precision": 0.5605,
+      "micro_recall": 0.5605,
+      "micro_f1": 0.5605,
+      "per_class": {
+        "noise": {
+          "precision": 0.6869,
+          "recall": 0.0302,
+          "f1-score": 0.0579,
+          "support": 4499.0
+        },
+        "parking": {
+          "precision": 0.5246,
+          "recall": 0.9851,
+          "f1-score": 0.6846,
+          "support": 6959.0
+        },
+        "sanitation": {
+          "precision": 0.8971,
+          "recall": 0.9957,
+          "f1-score": 0.9439,
+          "support": 937.0
+        },
+        "street_water": {
+          "precision": 1.0,
+          "recall": 0.1016,
+          "f1-score": 0.1844,
+          "support": 2127.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          136,
+          4363,
+          0,
+          0
+        ],
+        [
+          0,
+          6855,
+          104,
+          0
+        ],
+        [
+          0,
+          4,
+          933,
+          0
+        ],
+        [
+          62,
+          1846,
+          3,
+          216
+        ]
+      ]
+    },
+    {
+      "method": "TF-IDF + Logistic Regression",
+      "macro_precision": 0.8647,
+      "macro_recall": 0.8723,
+      "macro_f1": 0.8642,
+      "micro_precision": 0.7972,
+      "micro_recall": 0.7972,
+      "micro_f1": 0.7972,
+      "per_class": {
+        "noise": {
+          "precision": 0.637,
+          "recall": 0.806,
+          "f1-score": 0.7116,
+          "support": 4499.0
+        },
+        "parking": {
+          "precision": 0.8618,
+          "recall": 0.7106,
+          "f1-score": 0.7789,
+          "support": 6959.0
+        },
+        "sanitation": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 937.0
+        },
+        "street_water": {
+          "precision": 0.9601,
+          "recall": 0.9727,
+          "f1-score": 0.9664,
+          "support": 2127.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          3626,
+          792,
+          0,
+          81
+        ],
+        [
+          2009,
+          4945,
+          0,
+          5
+        ],
+        [
+          0,
+          0,
+          937,
+          0
+        ],
+        [
+          57,
+          1,
+          0,
+          2069
+        ]
+      ]
+    },
+    {
+      "method": "Proposed hybrid",
+      "macro_precision": 0.8367,
+      "macro_recall": 0.8612,
+      "macro_f1": 0.8434,
+      "micro_precision": 0.7858,
+      "micro_recall": 0.7858,
+      "micro_f1": 0.7858,
+      "per_class": {
+        "noise": {
+          "precision": 0.6303,
+          "recall": 0.8064,
+          "f1-score": 0.7076,
+          "support": 4499.0
+        },
+        "parking": {
+          "precision": 0.8594,
+          "recall": 0.6956,
+          "f1-score": 0.7689,
+          "support": 6959.0
+        },
+        "sanitation": {
+          "precision": 0.8975,
+          "recall": 1.0,
+          "f1-score": 0.946,
+          "support": 937.0
+        },
+        "street_water": {
+          "precision": 0.9598,
+          "recall": 0.9426,
+          "f1-score": 0.9511,
+          "support": 2127.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          3628,
+          792,
+          0,
+          79
+        ],
+        [
+          2009,
+          4841,
+          104,
+          5
+        ],
+        [
+          0,
+          0,
+          937,
+          0
+        ],
+        [
+          119,
+          0,
+          3,
+          2005
+        ]
+      ]
+    }
+  ]
+}

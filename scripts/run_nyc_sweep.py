@@ -1,4 +1,7 @@
-"""Threshold sensitivity (theta_m x theta_t) and scalability prefixes (Fig. 2), NYC 311."""
+"""Threshold sensitivity (theta_m x theta_t) and scalability prefixes (Fig. 2), NYC 311.
+The scalability entries also record the work counters behind the complexity analysis
+(Section V-C): candidate-index entries scanned, match evaluations and merge-closure
+iterations per record, and the largest referent bucket."""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from factrepo.common import nyc, run, ev, RESULTS
@@ -18,6 +21,9 @@ for N in (5000, 10000, 20000, 50000, 100000):
         for _ in range(3):  # best of three timing runs
             R, lab, m = run(d.iloc[:N].reset_index(drop=True), **kw)
             best = m if best is None or m['secs'] < best['secs'] else best
-        scal.append(dict(N=N, config=name, reduction=best['reduction'], secs=best['secs'], rps=best['rps']))
+        st = best['stat']
+        scal.append(dict(N=N, config=name, reduction=best['reduction'], secs=best['secs'], rps=best['rps'],
+                         scanned_per_record=st['scanned'] / N, match_per_record=st['match'] / N,
+                         closure_iters_per_record=st.get('closure_iters', 0) / N, max_bucket=st['max_bucket']))
         print(scal[-1], flush=True)
 json.dump(dict(sweep=sweep, scalability=scal), open(os.path.join(RESULTS, 'nyc_sweep_scalability.json'), 'w'), indent=1, default=float)
